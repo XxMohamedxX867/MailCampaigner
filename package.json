@@ -1,0 +1,13 @@
+{
+  "name": "mail-campaigner",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "build:exe": "npm run build && node scripts/package-exe.js"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.19.0",
+    "concurrently": "^8.2.2"
+  }
+}

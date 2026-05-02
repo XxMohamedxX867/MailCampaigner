@@ -1,0 +1,5 @@
+Email,Name,Company,City
+john.doe@example.com,John Doe,Acme Corp,New York
+jane.smith@example.com,Jane Smith,Tech Solutions,London
+invalid-email-address,Bad Email,,
+test@gmail.com,Test User,Google,Mountain View
